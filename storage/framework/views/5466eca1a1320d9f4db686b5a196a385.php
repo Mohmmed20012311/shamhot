@@ -1,0 +1,2 @@
+
+<img style="width: unset;" <?php echo e($attributes); ?> src=<?php echo e(url('image/home/logo-nutrition-2.png')); ?> class="u-logo-image u-logo-image-1"><?php /**PATH C:\xamppTest\htdocs\web\artical\resources\views/components/application-logo.blade.php ENDPATH**/ ?>
